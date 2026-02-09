@@ -1,0 +1,406 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¦ÌVision V5.40.0.12
+Copyright (C) 2024 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: itt W, Forward, LIC=VGXG8-3DNTB-BSLYX-H2GR5-KKDDD-IZBKB
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.40.0.5
+Toolchain Path:  D:\Work Program\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.22
+Assembler:       Armasm.exe V6.22
+Linker/Locator:  ArmLink.exe V6.22
+Library Manager: ArmAr.exe V6.22
+Hex Converter:   FromElf.exe V6.22
+CPU DLL:         SARMCM3.DLL V5.40.0.5
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.21.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\Administrator\Desktop\app\project\MDK_V5\AT32F403AVGT7_WorkBench.uvprojx
+Project File Date:  02/09/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.22', folder: 'D:\Work Program\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'AT32F403AVGT7_WorkBench'
+After Build - User command #1: "D:\Work Area\Code For WorkBench\DI02_TFT3.5\app\project\MDK_V5\keil5_disp_size_bar.exe"
+ram:
+  RW_IRAM1 :0x20004000
+  224.00 KB :|¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö____________|   43.83 % (   98.17 KB /   224.00 KB) [128848 B]
+flash:
+  ER_IROM1 :0x8004000
+    1.00 MB :|¡ö___________________|    7.57 % (    0.08 MB /     1.00 MB) [969184 B]
+After Build - User command #2: fromelf.exe --bin --output .\Listings\AT32F403AVGT7_WorkBench.bin .\objects\AT32F403AVGT7_WorkBench.axf
+".\objects\AT32F403AVGT7_WorkBench.axf" - 0 Error(s), 0 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.Arm-2D.1.2.6-dev127.pack
+                ARM::Arm-2D@1.2.6-dev127
+                A 2D graphic library optimized for Cortex-M processors.
+   * Component: Balls Version: 1.0.0
+   * Component: Controls Version: 2.15.7
+   * Component: LCD ASCII Printf Version: 3.0.2
+   * Component: Loaders Version: 5.5.3
+   * Component: Display Adapter Version: 4.4.3
+   * Component: PFB Version: 3.2.4
+   * Component: RTOS Helper Variant: User Custom Version: 1.1.0
+   * Component: Alpha-Blending Version: 1.2.5
+   * Component: Core Version: 1.2.5
+   * Component: Filter Version: 1.2.5
+   * Component: Transform Version: 1.2.5
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.3.0.pack
+                ARM::CMSIS@6.3.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.2.0
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS-Compiler.2.1.0.pack
+                ARM::CMSIS-Compiler@2.1.0
+                CMSIS Compiler extensions for Arm Compiler, GCC, Clang, and IAR Compiler
+   * Component: STDOUT Version: 1.1.0
+   * Component: CORE Version: 1.1.0
+   * Component: Event Recorder Version: 1.1.0
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS-DSP.1.17.0.pack
+                ARM::CMSIS-DSP@1.17.0
+                CMSIS Embedded Compute Library
+   * Component: DSP Variant: Source Version: 1.17.0
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS-View.1.2.0.pack
+                ARM::CMSIS-View@1.2.0
+                Debugger visualization of software events and statistics
+   * Component: Event Recorder Variant: DAP Version: 1.6.0
+
+Package Vendor: ArteryTek
+                
+                ArteryTek::AT32F403A_407_DFP@2.2.2
+                ArteryTek AT32F403A_407 Series Device Support,Drivers
+
+Package Vendor: GorgonMeducer
+                https://raw.githubusercontent.com/GorgonMeducer/perf_counter/CMSIS-Pack/cmsis-pack/GorgonMeducer.perf_counter.2.5.4.pack
+                GorgonMeducer::perf_counter@2.5.4
+                This is a dedicated performance counter designed for micro-controllers. For Cortex-M processors, the `perf_counter` uses the SysTick by default. It shares the SysTick with users' original SysTick functions without interfering with them. This library brings new functionalities, such as performance counter, `perfc_delay_us()`, `perfc_delay_ms()` and implements `clock()` defined in `time.h`. It provides a template for porting the `perf_counter` to different architectures or using a different Timer instead of SysTick in Cortex-M processors.
+   * Component: Core Variant: Source Version: 2.5.4
+   * Component: FreeRTOS Patch Version: 2.5.4
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/Acceleration
+  ./RTE/CMSIS-View
+  ./RTE/_AT32F403AVGT7_WorkBench
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/Helper/Include
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/Library/Include
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/common/controls
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/common/loader
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/common/loader/freetype_loader
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/common/loader/freetype_loader/freetype/include
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/common/opcodes
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/demos
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/Arm-2D/1.2.6-dev127/examples/render_tests
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/CMSIS-Compiler/2.1.0/include
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/CMSIS-DSP/1.17.0/Include
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/CMSIS-DSP/1.17.0/PrivateInclude
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/CMSIS-View/1.2.0/EventRecorder/Include
+  D:/Work Program/Keil_v5/ARM/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include
+  D:/Work Program/Keil_v5/ARM/Packs/ArteryTek/AT32F403A_407_DFP/2.2.2/Device/Include
+  D:/Work Program/Keil_v5/ARM/Packs/GorgonMeducer/perf_counter/2.5.4
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ::CMSIS-Compiler:STDOUT(API)@1.1.0
+      Include file:  include/retarget_stdout.h
+
+   * Component: ARM::Acceleration:Arm-2D Demos:Balls@1.0.0
+      Source file:   examples/demos/arm_2d_scene_balls.c
+      Include file:  examples/demos/arm_2d_scene_balls.h
+
+   * Component: ARM::Acceleration:Arm-2D Extras:Controls@2.15.7
+      Source file:   examples/common/controls/controls.c
+      Source file:   examples/common/controls/spinning_wheel.c
+      Source file:   examples/common/controls/progress_bar_drill.c
+      Source file:   examples/common/controls/progress_bar_flowing.c
+      Source file:   examples/common/controls/progress_bar_simple.c
+      Source file:   examples/common/controls/progress_bar_round.c
+      Source file:   examples/common/controls/__simple_list.c
+      Source file:   examples/common/asset/arm_2d_asset_helium.c
+      Source file:   examples/common/asset/arm_2d_asset_pointer_sec.c
+      Source file:   examples/common/asset/arm_2d_asset_fan_blade.c
+      Source file:   examples/common/asset/arm_2d_asset_RadialGradient.c
+      Source file:   examples/common/asset/arm_2d_asset_wifi_signal.c
+      Source file:   examples/common/asset/arm_2d_asset_software.c
+      Source file:   examples/common/asset/arm_2d_asset_watch_panel.c
+      Source file:   examples/common/asset/arm_2d_asset_WatchCoverRound.c
+      Source file:   examples/common/asset/arm_2d_asset_ECGScan.c
+      Source file:   examples/common/asset/arm_2d_asset_HallowOutCircleMask.c
+      Source file:   examples/common/asset/arm_2d_asset_Fire8x4.c
+      Source file:   examples/common/asset/arm_2d_asset_gear_01.c
+      Source file:   examples/common/asset/arm_2d_asset_GlassBall.c
+      Source file:   examples/common/asset/arm_2d_asset_liberalsans_regular_ascii_font32.c
+      Source file:   examples/common/asset/arm_2d_asset_small_icon_sun.c
+      Source file:   examples/common/asset/arm_2d_asset_liberalsans_regular_ascii_font64.c
+      Source file:   examples/common/asset/arm_2d_asset_circle_mask.c
+      Source file:   examples/common/asset/arm_2d_asset_ClockMarking.c
+      Source file:   examples/common/asset/arm_2d_asset_BackgroundSmall.c
+      Source file:   examples/common/asset/arm_2d_asset_star.c
+      Source file:   examples/common/asset/arm_2d_asset_GlassHalo.c
+      Source file:   examples/common/asset/arm_2d_asset_ECG.c
+      Source file:   examples/common/asset/arm_2d_asset_Cuisine.c
+      Source file:   examples/common/asset/arm_2d_asset_alarm_clock_font64.c
+      Source file:   examples/common/asset/arm_2d_asset_compass.c
+      Source file:   examples/common/asset/arm_2d_asset_background.c
+      Source file:   examples/common/asset/arm_2d_asset_Earth.c
+      Source file:   examples/common/asset/arm_2d_asset_GlassBall40.c
+      Source file:   examples/common/asset/arm_2d_asset_gear_02.c
+      Source file:   examples/common/asset/arm_2d_asset_liberalsans_regular_ascii_font14.c
+      Source file:   examples/common/asset/arm_2d_asset_DigitsFont.c
+      Source file:   examples/common/asset/arm_2d_asset_alarm_clock_font32.c
+      Source file:   examples/common/asset/arm_2d_asset_QuarterSector.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_multicore.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_smartmeter.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_compute.c
+      Source file:   examples/common/asset/arm_2d_asset_white_noise.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_wearables.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_automobile.c
+      Source file:   examples/common/asset/arm_2d_asset_SolidCircleSmall.c
+      Source file:   examples/common/asset/arm_2d_asset_doge_small.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_enterprise.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_visual_sensor.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_healthcare.c
+      Source file:   examples/common/asset/arm_2d_asset_ScanSector.c
+      Source file:   examples/common/asset/arm_2d_asset_TinyDot.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_drone.c
+      Source file:   examples/common/asset/arm_2d_asset_ThreeQuarterRing.c
+      Source file:   examples/common/asset/arm_2d_asset_doge.c
+      Source file:   examples/common/asset/arm_2d_asset_doge_dance.c
+      Source file:   examples/common/asset/arm_2d_asset_RadarBackground.c
+      Source file:   examples/common/asset/arm_2d_asset_RoundedSquare.c
+      Source file:   examples/common/asset/arm_2d_asset_SolidSquare.c
+      Source file:   examples/common/asset/arm_2d_asset_MeterPanel.c
+      Source file:   examples/common/asset/arm_2d_asset_TinyCross.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_Developer.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_Durability.c
+      Source file:   examples/common/asset/arm_2d_asset_icon_mobile.c
+      Source file:   examples/common/controls/qrcode_box/qrcodegen.c
+      Source file:   examples/common/controls/meter_pointer.c
+      Source file:   examples/common/controls/qrcode_box/qrcode_box.c
+      Source file:   examples/common/controls/crt_screen.c
+      Source file:   examples/common/asset/arm_2d_asset_WhiteDotSmall.c
+      Source file:   examples/common/asset/arm_2d_asset_wave.c
+      Source file:   examples/common/controls/waveform_view.c
+      Source file:   examples/common/asset/arm_2d_asset_QuaterArc.c
+      Source file:   examples/common/asset/arm_2d_asset_WhiteDotMiddle.c
+      Source file:   examples/common/asset/arm_2d_asset_blue_slashes.c
+      Source file:   examples/common/controls/number_list.c
+      Source file:   examples/common/controls/cloudy_glass.c
+      Source file:   examples/common/controls/foldable_panel.c
+      Source file:   examples/common/asset/arm_2d_asset_SpinWheel.c
+      Source file:   examples/common/controls/battery_gasgauge.c
+      Source file:   examples/common/asset/arm_2d_asset_GreenCircle.c
+      Source file:   examples/common/asset/arm_2d_asset_QuaterArcSmall.c
+      Source file:   examples/common/asset/arm_2d_asset_QuaterArcBig.c
+      Source file:   examples/common/controls/text_list.c
+      Source file:   examples/common/controls/image_box.c
+      Source file:   examples/common/asset/arm_2d_asset_ListCover.c
+      Source file:   examples/common/controls/text_tracking_list.c
+      Source file:   examples/common/controls/dynamic_nebula.c
+      Source file:   examples/common/controls/spin_zoom_widget.c
+      Source file:   examples/common/controls/histogram.c
+      Source file:   examples/common/controls/ring_indication.c
+      Source file:   examples/common/asset/arm_2d_asset_WhiteDotBig.c
+      Source file:   examples/common/controls/icon_list.c
+      Source file:   examples/common/asset/arm_2d_asset_QuaterArcMiddle.c
+      Source file:   examples/common/controls/progress_wheel.c
+      Source file:   examples/common/controls/text_box.c
+      Source file:   examples/common/controls/list_view.c
+      Source file:   examples/common/asset/arm_2d_asset_battery_gasgauge_block.c
+      Source file:   examples/common/asset/arm_2d_asset_battery_gasgauge_grade_boarder.c
+      Source file:   examples/common/asset/arm_2d_asset_SinWave.c
+      Source file:   examples/common/asset/arm_2d_asset_glass_reflection_wide.c
+      Source file:   examples/common/asset/arm_2d_asset_glass_reflection_narrow.c
+      Source file:   examples/common/asset/arm_2d_asset_Lighting.c
+      Source file:   examples/common/asset/arm_2d_asset_Pointer.c
+      Source file:   examples/common/asset/arm_2d_asset_battery_boarder_1.c
+
+   * Component: ARM::Acceleration:Arm-2D Extras:LCD ASCII Printf@3.0.2
+      Source file:   Helper/Source/arm_2d_asset_glcd_fonts.c
+      Source file:   Helper/Source/arm_2d_helper_font.c
+      Include file:  Helper/Include/arm_2d_helper_font.h
+      Include file:  Helper/Include/arm_extra_lcd_printf.h
+
+   * Component: ARM::Acceleration:Arm-2D Extras:Loaders@5.5.3
+      Include file:  examples/common/loader/tjpgd_loader/arm_tjpgd_cfg.h
+      Source file:   examples/common/loader/zjpgd_loader/zjpgd_loader.c
+      Source file:   examples/common/loader/__arm_2d_loader_common.c
+      Source file:   examples/common/loader/zjpgd_loader/zjpgd/zjpgd.c
+      Source file:   examples/common/loader/generic_loader/arm_2d_generic_loader.c
+      Source file:   examples/common/loader/generic_loader/template/user_generic_loader_template.c
+      Source file:   examples/common/loader/tjpgd_loader/tjpgd_loader.c
+      Source file:   examples/common/loader/tjpgd_loader/tjpgd/tjpgd.c
+      Include file:  examples/common/loader/generic_loader/template/user_generic_loader_template.h
+      Source file:   examples/common/loader/zhrgb565_loader/zhrgb565_loader.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/base/ftglyph.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/sfnt/sfnt.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/autofit/autofit.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/cff/cff.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/base/ftbitmap.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/base/ftdebug.c
+      Source file:   examples/common/loader/freetype_loader/freetype_loader.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/truetype/truetype.c
+      Source file:   examples/common/loader/qoi_loader/qoi_loader.c
+      Source file:   examples/common/loader/qoi_loader/qoi_decoder/arm_qoi_decoder.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/psaux/psaux.c
+      Include file:  examples/common/loader/freetype_loader/freetype_loader.h
+      Source file:   examples/common/loader/freetype_loader/freetype/src/base/ftbase.c
+      Source file:   examples/common/loader/freetype_loader/freetype/src/smooth/smooth.c
+      Include file:  examples/common/loader/freetype_loader/arm_freetype_cfg.h
+      Include file:  examples/common/loader/zjpgd_loader/arm_zjpgd_cfg.h
+      Source file:   examples/common/loader/freetype_loader/freetype/src/base/ftsystem.c
+      Include file:  examples/common/loader/qoi_loader/arm_qoi_cfg.h
+      Include file:  examples/common/loader/zhrgb565_loader/arm_zhrgb565_cfg.h
+      Source file:   examples/common/loader/freetype_loader/freetype/src/base/ftinit.c
+      Source file:   examples/common/loader/zhrgb565_loader/zhrgb565/zhRGB565_Decoder/zhRGB565_Decoder.c
+
+   * Component: ARM::Acceleration:Arm-2D Helper:Display Adapter@4.4.3
+      Include file:  Helper/template/arm_2d_disp_adapter.h
+      Source file:   Helper/template/arm_2d_disp_adapter.c
+
+   * Component: ARM::Acceleration:Arm-2D Helper:PFB@3.2.4
+      Include file:  examples/common/scenes/fan/arm_2d_scene_fan.h
+      Source file:   examples/common/scenes/fan/arm_2d_scene_fan.c
+      Include file:  examples/common/scenes/alarm_clock/arm_2d_scene_alarm_clock.h
+      Source file:   examples/common/asset/arm_2d_asset_radial_line_pattern.c
+      Include file:  examples/common/scenes/fitness/arm_2d_scene_fitness.h
+      Source file:   examples/common/scenes/knob/arm_2d_scene_knob.c
+      Source file:   examples/common/asset/arm_2d_asset_knob_circle_quater.c
+      Include file:  examples/common/scenes/histogram/arm_2d_scene_histogram.h
+      Source file:   examples/common/asset/arm_2d_asset_wedge_pattern.c
+      Source file:   examples/common/scenes/histogram/arm_2d_scene_histogram.c
+      Source file:   examples/common/scenes/animate_background/arm_2d_scene_animate_background_vres.c
+      Source file:   examples/common/scenes/animate_background/arm_2d_scene_animate_background.c
+      Include file:  examples/common/scenes/knob/arm_2d_scene_knob.h
+      Source file:   examples/common/scenes/bubble_charging/arm_2d_scene_bubble_charging.c
+      Include file:  examples/common/scenes/animate_background/arm_2d_scene_animate_background.h
+      Include file:  examples/common/scenes/bubble_charging/arm_2d_scene_bubble_charging.h
+      Source file:   examples/common/asset/arm_2d_asset_radial_line_cover.c
+      Source file:   examples/common/scenes/alarm_clock/arm_2d_scene_alarm_clock.c
+      Source file:   Helper/Source/arm_2d_asset_white_dot.c
+      Source file:   Helper/Source/arm_2d_helper.c
+      Source file:   Helper/Source/arm_2d_helper_shape.c
+      Source file:   Helper/Source/arm_2d_asset_circle_small.c
+      Source file:   Helper/Source/arm_2d_helper_built_in.c
+      Source file:   Helper/Source/arm_2d_helper_scene.c
+      Include file:  examples/common/opcodes/__arm_2d_example_opcodes_common.h
+      Include file:  examples/common/opcodes/arm_2d_user_opcode_draw_line.h
+      Include file:  examples/common/opcodes/arm_2d_user_opcode_draw_circle.h
+      Source file:   Helper/Source/arm_2d_asset_cmsis_logo.c
+      Source file:   Helper/Source/busy_wheel.c
+      Source file:   examples/common/scenes/meter/arm_2d_scene_meter.c
+      Source file:   Helper/Source/console_box.c
+      Include file:  examples/common/scenes/meter/arm_2d_scene_meter.h
+      Source file:   Helper/Source/arm_2d_helper_control.c
+      Source file:   Helper/Source/arm_2d_helper_list.c
+      Source file:   examples/common/opcodes/arm_2d_user_opcode_draw_line.c
+      Source file:   Helper/Source/arm_2d_helper_pfb.c
+      Source file:   Helper/template/arm_2d_helper_rtos_user.c
+      Source file:   examples/common/opcodes/arm_2d_user_opcode_draw_circle.c
+      Source file:   examples/common/scenes/watch/arm_2d_scene_watch.c
+      Include file:  examples/common/scenes/watch/arm_2d_scene_watch.h
+      Source file:   examples/common/scenes/fitness/arm_2d_scene_fitness.c
+
+   * Component: ARM::Acceleration:Arm-2D Helper:RTOS Helper&User Custom@1.1.0
+      Source file:   Helper/template/arm_2d_helper_rtos_user.c
+
+   * Component: ARM::Acceleration:Arm-2D:Alpha-Blending@1.2.5
+      Source file:   Library/Source/arm_2d_alpha_blending.c
+
+   * Component: ARM::Acceleration:Arm-2D:Core@1.2.5
+      Source file:   Library/Source/arm_2d.c
+      Include file:  Library/template/arm_2d_user_opcode_template_i_cp_src.h
+      Source file:   Library/Source/arm_2d_draw.c
+      Include file:  examples/common/controls/template/user_control_template.h
+      Source file:   Helper/template/arm_2d_scene_template.c
+      Include file:  Helper/template/arm_2d_scene_template.h
+      Source file:   Library/Source/arm_2d_conversion.c
+      Source file:   Library/template/arm_2d_user_opcode_template_i_draw.c
+      Source file:   Library/Source/arm_2d_async.c
+      Include file:  Library/template/arm_2d_user_opcode_template_i_draw.h
+      Source file:   examples/common/controls/template/user_control_template.c
+      Source file:   Library/template/arm_2d_user_opcode_template_i_cp_src.c
+
+   * Component: ARM::Acceleration:Arm-2D:Filter@1.2.5
+      Source file:   Library/Source/arm_2d_filter.c
+
+   * Component: ARM::Acceleration:Arm-2D:Transform@1.2.5
+      Source file:   Library/Source/arm_2d_transform.c
+
+   * Component: ARM::CMSIS-Compiler:CORE@1.1.0
+      Source file:   source/armcc/retarget_io.c
+
+   * Component: ARM::CMSIS-Compiler:STDOUT:Event Recorder@1.1.0
+      Source file:   source/stdout_evr.c
+
+   * Component: ARM::CMSIS-View:Event Recorder&DAP@1.6.0
+      Source file:   EventRecorder/Source/EventRecorder.c
+      Include file:  EventRecorder/Include/EventRecorder.h
+      Include file:  EventRecorder/Config/EventRecorderConf.h
+
+   * Component: ARM::CMSIS:CORE@6.2.0
+
+   * Component: ARM::CMSIS:DSP&Source@1.17.0
+      Source file:   Source/DistanceFunctions/DistanceFunctions.c
+      Include file:  Include/arm_const_structs.h
+      Source file:   Source/FastMathFunctions/FastMathFunctions.c
+      Source file:   Source/SVMFunctions/SVMFunctions.c
+      Source file:   Source/WindowFunctions/WindowFunctions.c
+      Source file:   Source/TransformFunctions/TransformFunctions.c
+      Include file:  Include/arm_const_structs_f16.h
+      Source file:   Source/QuaternionMathFunctions/QuaternionMathFunctions.c
+      Source file:   Source/CommonTables/CommonTables.c
+      Include file:  Include/arm_math.h
+      Include file:  Include/arm_common_tables_f16.h
+      Source file:   Source/ComplexMathFunctions/ComplexMathFunctions.c
+      Source file:   Source/ComplexMathFunctions/ComplexMathFunctionsF16.c
+      Source file:   Source/CommonTables/CommonTablesF16.c
+      Include file:  Include/arm_math_f16.h
+      Source file:   Source/BayesFunctions/BayesFunctions.c
+      Source file:   Source/MatrixFunctions/MatrixFunctions.c
+      Source file:   Source/StatisticsFunctions/StatisticsFunctions.c
+      Source file:   Source/SupportFunctions/SupportFunctions.c
+      Source file:   Source/InterpolationFunctions/InterpolationFunctions.c
+      Source file:   Source/BasicMathFunctions/BasicMathFunctionsF16.c
+      Include file:  Include/arm_common_tables.h
+      Source file:   Source/ControllerFunctions/ControllerFunctions.c
+      Source file:   Source/FilteringFunctions/FilteringFunctionsF16.c
+      Source file:   Source/FilteringFunctions/FilteringFunctions.c
+      Source file:   Source/BasicMathFunctions/BasicMathFunctions.c
+      Source file:   Source/TransformFunctions/TransformFunctionsF16.c
+      Source file:   Source/DistanceFunctions/DistanceFunctionsF16.c
+      Source file:   Source/SVMFunctions/SVMFunctionsF16.c
+      Source file:   Source/FastMathFunctions/FastMathFunctionsF16.c
+      Source file:   Source/BayesFunctions/BayesFunctionsF16.c
+      Source file:   Source/InterpolationFunctions/InterpolationFunctionsF16.c
+      Source file:   Source/StatisticsFunctions/StatisticsFunctionsF16.c
+      Source file:   Source/SupportFunctions/SupportFunctionsF16.c
+      Source file:   Source/MatrixFunctions/MatrixFunctionsF16.c
+
+   * Component: GorgonMeducer::Utilities:perf_counter:Core&Source@2.5.4
+      Include file:  perf_counter.h
+      Source file:   systick_wrapper_gnu.s
+      Source file:   perf_counter.c
+      Source file:   perfc_port_default.c
+
+   * Component: GorgonMeducer::Utilities:perf_counter:FreeRTOS Patch@2.5.4
+      Source file:   os/perf_os_patch_freertos.c
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>

@@ -1,0 +1,50 @@
+#ifndef __DI02_H
+#define __DI02_H
+
+#define ADC_CHANNEL          14
+
+typedef enum
+{
+    LOGO,		  /* 280*40 */
+
+} page_e;
+
+
+typedef struct
+{
+    uint16_t  AD_Value   [ADC_CHANNEL];
+ 
+    float     AD_Voltage [ADC_CHANNEL];
+ 
+    float   test_voltag;
+ 
+    float   test_diode;
+ 
+    float   usba_vtg;
+ 
+    float   usba_dp;
+ 
+    float   usba_dm;
+ 
+    float   usba_crt;
+ 
+    float   typec_vtg;
+ 
+    float   typec_dp;
+ 
+    float   typec_dm;
+    float   typec_cc1;
+    float   typec_cc2;
+    float   typec_crt;
+
+} voltage_t;
+
+typedef struct
+{
+    voltage_t voltage;
+
+} DI02_t;
+
+extern DI02_t sdi02;
+
+#endif
