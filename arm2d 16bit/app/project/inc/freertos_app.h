@@ -32,7 +32,7 @@
 
 #include "arm_2d.h"
 #include "arm_2d_disp_adapters.h"
-
+#include "arm_2d_scene_matrix.h"
 /* add user code end private includes */
 
 /* exported types -------------------------------------------------------------*/

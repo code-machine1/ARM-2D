@@ -331,8 +331,7 @@ void DMA1_Channel2_IRQHandler(void)
 
   /* add user code end DMA1_Channel2_IRQ 1 */
 }
-
-
+ 
 /* add user code begin 1 */
 
 /* add user code end 1 */

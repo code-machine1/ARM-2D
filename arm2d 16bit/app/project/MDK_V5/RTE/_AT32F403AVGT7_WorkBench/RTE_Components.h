@@ -15,8 +15,10 @@
  */
 #define CMSIS_device_header "at32f403a_407.h"
 
-/* ARM::Acceleration:Arm-2D Demos:Balls@1.0.0 */
-#define RTE_Acceleration_Arm_2D_Demos_Balls
+/* ARM::Acceleration:Arm-2D Demos:Matrix@2.0.1 */
+#define RTE_Acceleration_Arm_2D_Demos_Matrix
+/* ARM::Acceleration:Arm-2D Demos:Showing Animation with zhRGB565@2.4.1 */
+#define RTE_Acceleration_Arm_2D_Demos_zhRGB565
 /* ARM::Acceleration:Arm-2D Extras:Controls@2.15.7 */
 #define RTE_Acceleration_Arm_2D_Extra_Controls
 /* ARM::Acceleration:Arm-2D Extras:LCD ASCII Printf@3.0.2 */
@@ -35,8 +37,6 @@
 
 /* ARM::Acceleration:Arm-2D Helper:PFB@3.2.4 */
 #define RTE_Acceleration_Arm_2D_Helper_PFB
-/* ARM::Acceleration:Arm-2D Helper:RTOS Helper&User Custom@1.1.0 */
-#define RTE_Acceleration_Arm_2D_Helper_RTOS_USER
 /* ARM::Acceleration:Arm-2D:Alpha-Blending@1.2.5 */
 #define RTE_Acceleration_Arm_2D_Alpha_Blending
 /* ARM::Acceleration:Arm-2D:Core@1.2.5 */

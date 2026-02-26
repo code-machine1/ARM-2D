@@ -196,7 +196,7 @@ int main(void)
   
   /* wait for system ready */
   delay_ms(1000);
-  printf("system reday\r\n");
+  //printf("system reday\r\n");
   /* add user code end 2 */
 
   /* init freertos function. */

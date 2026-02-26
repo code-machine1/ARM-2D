@@ -165,6 +165,7 @@
             <ParametersSub name="MCU_SRAM_SIZE" value="98304"/>
             <ParametersSub name="configCPU_CLOCK_HZ" value="240000000"/>
             <ParametersSub name="configUSE_RECURSIVE_MUTEXES" value="1"/>
+            <ParametersSub name="TOTAL_HEAP_SIZE" value="81920"/>
         </Parameters>
         <Tasks>
             <ParametersGroup>
@@ -258,7 +259,7 @@
             <ParametersGroup>
                 <ParametersSub name="TaskName" value="lcd_task"/>
                 <ParametersSub name="TaskPriority" value="0"/>
-                <ParametersSub name="TaskStackSize" value="1024"/>
+                <ParametersSub name="TaskStackSize" value="18432"/>
                 <ParametersSub name="TaskEntryFunction" value="lcd_func"/>
                 <ParametersSub name="TaskCodeGenerationOption" value="Default"/>
                 <ParametersSub name="TaskParameters" value="NULL"/>
@@ -499,7 +500,7 @@
     </PINInfo>
     <ProjectInfomation>
         <ProjectName>AT32F403AVGT7_WorkBench</ProjectName>
-        <ProjectLocation>C:/Users/Administrator/Desktop/app</ProjectLocation>
+        <ProjectLocation>C:/Users/Administrator/Desktop/ARM_2D/arm2d 16bit/app</ProjectLocation>
         <ToolchainIDE>MDK_V5</ToolchainIDE>
         <ARMCompiler>1</ARMCompiler>
         <BackupCode>true</BackupCode>

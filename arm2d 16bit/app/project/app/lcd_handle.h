@@ -4,7 +4,7 @@
 #include "freertos_app.h"
 
 
-#define LCD_TASK_TIME          5
+#define LCD_TASK_TIME          1
 
 void lcd_handle(void);
 

@@ -6,18 +6,18 @@
 [Found keyword]: ----------Execution Region----------
 [name]:  ER_IROM1 
 [Exec base]: 0x8004000
-[Size]: 0x13620
+[Size]: 0x150f4
 [Max]: 0x100000
 [Found keyword]: ----------Execution Region----------
 [name]:  RW_IRAM1 
 [Exec base]: 0x20004000
-[Size]: 0x188b0
+[Size]: 0x338b0
 [Max]: 0x38000
 [parse_keil_map over printf bar]: 
   RW_IRAM1 :0x20004000
-  224.00 KB :|¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö____________|   43.83 % (   98.17 KB /   224.00 KB) [128848 B]
+  224.00 KB :|¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö¡ö__|   92.04 % (  206.17 KB /   224.00 KB) [18256 B]
   ER_IROM1 :0x8004000
-    1.00 MB :|¡ö___________________|    7.57 % (    0.08 MB /     1.00 MB) [969184 B]
+    1.00 MB :|¡ö___________________|    8.23 % (    0.08 MB /     1.00 MB) [962316 B]
 [export csv]: ./AT32F403AVGT7_WorkBench_sort_by_flash.csv
 [export csv]: ./AT32F403AVGT7_WorkBench_sort_by_ram.csv
 [export xlsx]: AT32F403AVGT7_WorkBench_analysis.xlsx

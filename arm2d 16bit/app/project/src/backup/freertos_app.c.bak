@@ -170,7 +170,7 @@ void freertos_task_create(void)
   /* create lcd_task task */
   xTaskCreate(lcd_func,
               "lcd_task",
-              2048,
+              1024,
               NULL,
               0,
               &lcd_task_handle);
@@ -447,7 +447,7 @@ void lcd_func(void *pvParameters)
         arm_2d_init();
         disp_adapter0_init();
   }
-   arm_2d_scene_balls_init(&DISP0_ADAPTER);
+
   /* add user code end lcd_func 0 */
 
   /* add user code begin lcd_func 2 */
